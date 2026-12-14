@@ -102,3 +102,7 @@ gist:
 sass:
   sass_dir: _sass
   style: compressed
+
+# Repo tooling, not site content
+exclude:
+  - scripts
