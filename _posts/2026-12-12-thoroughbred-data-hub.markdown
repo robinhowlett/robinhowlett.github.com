@@ -17,10 +17,9 @@ The Hub was announced on November 19 with the line
 developers and, in its own words, to "AI agents" (software that does tasks for a person, like an assistant that can look things up on its own). Most of the reaction has been about the price, and fairly so. Repole himself [asked](https://x.com/RepoleStable/status/2122846659197505936) whether
 the goal was "to grow horse racing or find another way to make money off everyone trying to grow it." Cummings [wrote](https://x.com/PatCummingsNTA/status/2131436603151114702) that he looks forward to "what the pivot is in the coming weeks."
 
-Dobson was talking about pricing, and a lower price would help of course, but I think it is only part of it. The Hub itself appears to be both well built and thought out, and I commend them for positioning it for both individuals and AI agents. However, the terms around it look a lot like the terms racing has written for new channels before. And this time they apply to AI agents too, which may be as much a problem for The Jockey Club as for anyone it keeps out.
+Dobson was talking about pricing, and a lower price would help of course, but I think it is only part of it. The Hub itself appears to be both well built and thought out, and I commend them for positioning it for both individuals and AI agents. However, the terms around it look a lot like the terms racing has written for new channels before. And this time they apply to AI agents too.
 
-How important is my voice in all this? Perhaps not much. I don't bet, I've never owned a thoroughbred, paid a trainer or joined a syndicate. I don't work in the industry and my livelihood is not impacted by horse racing in any way. What I do have is an interest in building things. I've created free horse racing apps for years, tiptoeing around the walled gardens sometimes, so looser terms would make my life easier. The rest of this post is about why I think they'd be good for the horseplayer, and for The Jockey
-Club too.
+I've created free horse racing apps for years, tiptoeing around the walled gardens sometimes, so looser terms would make my life easier. But I think The Jockey Club is protecting the customers it has by keeping out the ones it's about to need. If the official records are too expensive or too restricted for AI tools to use, the assistants horseplayers ask about a race will answer from whatever else they can reach.
 
 <!-- more -->
 
